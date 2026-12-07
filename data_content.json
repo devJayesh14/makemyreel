@@ -1,0 +1,180 @@
+{
+  "reels": [
+    {
+      "id": "demo",
+      "tag": "Brand film",
+      "category": "brand",
+      "title": "Demo",
+      "blurb": "Quick brand showcase cut vertical for fast feed retention.",
+      "duration": "00:24",
+      "accent": "#e0592c",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "drift-jam",
+      "tag": "Event",
+      "category": "event",
+      "title": "Drift jam",
+      "blurb": "High-energy automotive & music meetup edited on-site before wrap.",
+      "duration": "00:32",
+      "accent": "#d94f24",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "marathon-brands",
+      "tag": "Event",
+      "category": "event",
+      "title": "Marathon Brands",
+      "blurb": "Morning run community highlights delivered the same morning.",
+      "duration": "00:29",
+      "accent": "#c84920",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "brand-cover",
+      "tag": "Event",
+      "category": "event",
+      "title": "Brand cover",
+      "blurb": "Pop-up launch recap with crowd reactions and founder soundbites.",
+      "duration": "00:27",
+      "accent": "#e0592c",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "cafe-opening",
+      "tag": "Brand film",
+      "category": "brand",
+      "title": "Cafe opening",
+      "blurb": "Pour-over closeups, ambiance pans, and opening-day buzz.",
+      "duration": "00:21",
+      "accent": "#b9421d",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "varmala-moment",
+      "tag": "Wedding",
+      "category": "wedding",
+      "title": "Varmala moment",
+      "blurb": "Couple entry and varmala highlight sent before the reception ended.",
+      "duration": "00:35",
+      "accent": "#e0592c",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "birthday-night",
+      "tag": "Event",
+      "category": "event",
+      "title": "Birthday night",
+      "blurb": "Candles, toast, and dance floor cuts synced to the party track.",
+      "duration": "00:26",
+      "accent": "#d94f24",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "saree-drop",
+      "tag": "Brand film",
+      "category": "brand",
+      "title": "Saree drop",
+      "blurb": "Festive collection lookbook filmed in natural Surat daylight.",
+      "duration": "00:19",
+      "accent": "#c84920",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "new-car-delivery",
+      "tag": "Event",
+      "category": "event",
+      "title": "New car delivery",
+      "blurb": "Showroom reveal, keys handover, and family reaction in 9:16.",
+      "duration": "00:22",
+      "accent": "#e0592c",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    },
+    {
+      "id": "mehendi-evening",
+      "tag": "Wedding",
+      "category": "wedding",
+      "title": "Mehendi evening",
+      "blurb": "Bright floral decor, dhol beats, and candid family performances.",
+      "duration": "00:31",
+      "accent": "#b9421d",
+      "instagram": "https://www.instagram.com/makemyreel_/",
+      "visible": true
+    }
+  ],
+  "packages": [
+    {
+      "id": "quick-reel",
+      "name": "Quick reel",
+      "price": "₹2,499",
+      "summary": "One moment, one great reel.",
+      "featured": false,
+      "features": [
+        "Up to 1.5 hours",
+        "1 edited reel",
+        "One revision"
+      ]
+    },
+    {
+      "id": "event-pack",
+      "name": "Event pack",
+      "price": "₹7,999",
+      "summary": "Most booked for parties and functions.",
+      "featured": true,
+      "badge": "MOST BOOKED",
+      "features": [
+        "Up to 5 hours",
+        "5 edited reels",
+        "Same-day delivery"
+      ]
+    },
+    {
+      "id": "wedding-all",
+      "name": "Wedding all package",
+      "price": "₹24,999",
+      "summary": "Full-day coverage of one function.",
+      "featured": false,
+      "features": [
+        "Up to 8 hours",
+        "10 edited reels",
+        "A highlight reel"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "outside-surat",
+      "question": "Do you shoot outside Surat?",
+      "answer": "Yes. We are based in Surat and travel across Gujarat — including Ahmedabad, Vadodara, Navsari, Valsad, Bharuch, and Vapi. Travel charges are quoted upfront before you confirm."
+    },
+    {
+      "id": "with-photographer",
+      "question": "Can you work alongside our wedding photographer?",
+      "answer": "Yes. We stay out of the main crew's frame and focus on quick, vertical moments made for social media."
+    },
+    {
+      "id": "how-fast",
+      "question": "How fast do I get the reel?",
+      "answer": "Same day. Short shoots usually get their reels before we leave the venue. For longer functions we send reels in batches so you can post while the event is still going."
+    },
+    {
+      "id": "how-to-book",
+      "question": "How do I book?",
+      "answer": "Fill out the booking form or DM @makemyreel_ on Instagram with your date, venue, and occasion. An advance locks your slot, and the balance is due on shoot day."
+    }
+  ],
+  "contact": {
+    "instagram": "makemyreel_",
+    "instagramUrl": "https://www.instagram.com/makemyreel_/",
+    "location": "Surat, Gujarat"
+  }
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join the crew — MakeMyReel</title>
+  <meta name="description" content="Apply to shoot and edit vertical reels with MakeMyReel in Surat and across Gujarat." />
+  <link rel="icon" type="image/svg+xml" href="assets/makemyreel-logo-square.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html">
+        <img src="assets/makemyreel-logo.svg" alt="MakeMyReel logo" />
+        <span>MakeMy<b>Reel</b></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="creators.html" aria-current="page">Join the crew</a>
+        <a class="btn btn-primary btn-sm" href="book.html">Book a shoot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Join the crew</span>
+        <h1>Shoot reels <em>with MakeMyReel.</em></h1>
+        <p class="lede">
+          We work with reel makers in and around Surat for busy wedding and event dates. Shoot, edit on site, and grow with the team.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:12px;">
+      <div class="wrap split-layout">
+        <div class="stack-cards reveal">
+          <article class="card">
+            <h3>A good phone</h3>
+            <p>An iPhone or flagship Android capable of clean 4K 60fps vertical capture in low light.</p>
+          </article>
+          <article class="card">
+            <h3>Your reels</h3>
+            <p>Three to five vertical edits you have shot and cut yourself so we can see your framing and pacing.</p>
+          </article>
+          <article class="card">
+            <h3>Near Surat</h3>
+            <p>Based in Surat or willing to travel smoothly across nearby Gujarat wedding and event venues.</p>
+          </article>
+          <article class="card">
+            <h3>Fast editing</h3>
+            <p>Comfortable cutting reels on your phone or laptop right at the venue for same-day delivery.</p>
+          </article>
+        </div>
+
+        <div class="form-card reveal">
+          <h2>Apply</h2>
+          <form data-enquiry="creator" novalidate>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="creator-name">Name</label>
+                <input id="creator-name" name="name" type="text" required />
+              </div>
+              <div class="field">
+                <label for="creator-city">City</label>
+                <input id="creator-city" name="city" type="text" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="creator-link">Instagram or portfolio link</label>
+              <input id="creator-link" name="portfolio" type="url" placeholder="https://" required />
+            </div>
+
+            <div class="field">
+              <label for="creator-about">About you</label>
+              <textarea id="creator-about" name="about" placeholder="What do you shoot most often?" required></textarea>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Send application</button>
+            <div class="form-status" role="status" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/makemyreel-logo.svg" alt="MakeMyReel logo" />
+            <span>MakeMy<b>Reel</b></span>
+          </a>
+          <p class="footer-tagline">Professional reel making agency. Event · Wedding · Brand film. Surat, Gujarat.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="creators.html">Join the crew</a></li>
+            <li><a href="book.html">Book a shoot</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/makemyreel_/" target="_blank" rel="noopener noreferrer" data-ig-link>Instagram · @makemyreel_</a></li>
+            <li><a href="book.html">Booking form</a></li>
+            <li data-location>Surat, Gujarat · travels across Gujarat</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MakeMyReel. All rights reserved.</span>
+        <span>Shot vertical · Edited on the spot</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
